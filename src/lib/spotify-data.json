@@ -1,0 +1,728 @@
+{
+  "year": 2026,
+  "dateRange": {
+    "start": "2026-01-01 00:38",
+    "end": "2026-11-23 22:22"
+  },
+  "summary": {
+    "totalMs": 6722050798,
+    "totalHours": 1867.2,
+    "playEntries": 42471,
+    "artists": 2182,
+    "songs": 8111,
+    "albumCoverageMs": 458804417,
+    "albumCoverage": null
+  },
+  "topArtists": [
+    {
+      "name": "The Weeknd",
+      "ms": 275828000,
+      "spotifyUri": "spotify:artist:1Xyo4u8uXC1ZmMpatF05PJ"
+    },
+    {
+      "name": "Bad Bunny",
+      "ms": 230968200,
+      "spotifyUri": null
+    },
+    {
+      "name": "Beyoncé",
+      "ms": 129996553,
+      "spotifyUri": "spotify:artist:6vWDO969PvNqNYHIOW5v0m"
+    },
+    {
+      "name": "Don Toliver",
+      "ms": 119174389,
+      "spotifyUri": null
+    },
+    {
+      "name": "XG",
+      "ms": 109207550,
+      "spotifyUri": null
+    },
+    {
+      "name": "Kanye West",
+      "ms": 106143483,
+      "spotifyUri": "spotify:artist:5K4W6rqBFWDnAN6FQUkS6x"
+    },
+    {
+      "name": "Kendrick Lamar",
+      "ms": 98691910,
+      "spotifyUri": null
+    },
+    {
+      "name": "Brent Faiyaz",
+      "ms": 69281785,
+      "spotifyUri": null
+    },
+    {
+      "name": "NewJeans",
+      "ms": 53853740,
+      "spotifyUri": null
+    },
+    {
+      "name": "Duman",
+      "ms": 27261600,
+      "spotifyUri": null
+    },
+    {
+      "name": "SZA",
+      "ms": 66059109,
+      "spotifyUri": "spotify:artist:7tYKF4w9nC0nq9CsPZTHyP"
+    },
+    {
+      "name": "Travis Scott",
+      "ms": 61137051,
+      "spotifyUri": null
+    },
+    {
+      "name": "Kehlani",
+      "ms": 56991107,
+      "spotifyUri": null
+    },
+    {
+      "name": "Childish Gambino",
+      "ms": 49198899,
+      "spotifyUri": "spotify:artist:73sIBHcqh3Z3NyqHKZ7FOL"
+    },
+    {
+      "name": "Amaarae",
+      "ms": 31166901,
+      "spotifyUri": null
+    }
+  ],
+  "topSongs": [
+    {
+      "title": "BAILE INoLVIDABLE",
+      "artist": "Bad Bunny",
+      "ms": 18339771,
+      "spotifyUri": "spotify:track:2lTm559tuIvatlT1u0JYG2"
+    },
+    {
+      "title": "NUEVAYoL",
+      "artist": "Bad Bunny",
+      "ms": 12221116,
+      "spotifyUri": "spotify:track:5TFD2bmFKGhoCRbX61nXY5"
+    },
+    {
+      "title": "UNIQUE",
+      "artist": "P1Harmony",
+      "ms": 11600531,
+      "spotifyUri": "spotify:track:2UcWuaUqRrKRL8iTA92ELO"
+    },
+    {
+      "title": "EoO",
+      "artist": "Bad Bunny",
+      "ms": 10927603,
+      "spotifyUri": "spotify:track:6J5kc12BW5HuP3d7C3vvx8"
+    },
+    {
+      "title": "TAKE MY BREATH",
+      "artist": "XG",
+      "ms": 9909891,
+      "spotifyUri": "spotify:track:6f9cRA5Ar7RggRyShSCmIl"
+    },
+    {
+      "title": "VeLDÁ",
+      "artist": "Bad Bunny",
+      "ms": 9246510,
+      "spotifyUri": "spotify:track:7d6yK8v8J484SWH5prIQiE"
+    },
+    {
+      "title": "LA MuDANZA",
+      "artist": "Bad Bunny",
+      "ms": 8738606,
+      "spotifyUri": "spotify:track:3G7agPwWfcORnWCAGMDOpm"
+    },
+    {
+      "title": "Toz Pembe",
+      "artist": "manifest",
+      "ms": 7364911,
+      "spotifyUri": "spotify:track:24CSPGkF9QB1zW07dgtZhr"
+    },
+    {
+      "title": "Hileli",
+      "artist": "manifest",
+      "ms": 7447291,
+      "spotifyUri": "spotify:track:4eBE6hpwm7aJxIY4iwgwU8"
+    },
+    {
+      "title": "BACKSTREETS",
+      "artist": "Don Toliver",
+      "ms": 6530730,
+      "spotifyUri": null
+    },
+    {
+      "title": "NEW DROP",
+      "artist": "Don Toliver",
+      "ms": 7357335,
+      "spotifyUri": "spotify:track:0A189BUGs0WHvEA09bWdA6"
+    },
+    {
+      "title": "MONACO",
+      "artist": "Bad Bunny",
+      "ms": 6816173,
+      "spotifyUri": "spotify:track:4MjDJD8cW7iVeWInc2Bdyj"
+    },
+    {
+      "title": "PIToRRO DE COCO",
+      "artist": "Bad Bunny",
+      "ms": 6653968,
+      "spotifyUri": "spotify:track:1OSOHTBFkIkhUtxhOyUksc"
+    },
+    {
+      "title": "IN THE RAIN",
+      "artist": "XG",
+      "ms": 7837505,
+      "spotifyUri": "spotify:track:4MJ7Oao7yDlUgoOR2kCg95"
+    },
+    {
+      "title": "House Of Balloons / Glass Table Girls",
+      "artist": "The Weeknd",
+      "ms": 6607429,
+      "spotifyUri": "spotify:track:50iiDJGpAPdr2VTrz999XA"
+    }
+  ],
+  "topAlbums": [
+    {
+      "title": "DeBÍ TiRAR MáS FOToS",
+      "artist": "Bad Bunny",
+      "ms": 102402763,
+      "spotifyUri": "spotify:album:5K79FLRUCSysQnVESLcTdb"
+    },
+    {
+      "title": "Trilogy",
+      "artist": "The Weeknd",
+      "ms": 51292126,
+      "spotifyUri": null
+    },
+    {
+      "title": "UNIQUE",
+      "artist": "P1Harmony",
+      "ms": 50467801,
+      "spotifyUri": "spotify:album:71EVZx82GopCyTNRZVkZSk"
+    },
+    {
+      "title": "Un Verano Sin Ti",
+      "artist": "Bad Bunny",
+      "ms": 50111029,
+      "spotifyUri": null
+    },
+    {
+      "title": "Hurry Up Tomorrow",
+      "artist": "The Weeknd",
+      "ms": 45426297,
+      "spotifyUri": null
+    },
+    {
+      "title": "KISS N TELL",
+      "artist": "aespa",
+      "ms": 40328022,
+      "spotifyUri": null
+    },
+    {
+      "title": "THE CORE - 核",
+      "artist": "XG",
+      "ms": 38802698,
+      "spotifyUri": "spotify:album:07J0T7JwhvJaX6ky1PiyM6"
+    },
+    {
+      "title": "HARDSTONE PSYCHO",
+      "artist": "Don Toliver",
+      "ms": 31173666,
+      "spotifyUri": null
+    },
+    {
+      "title": "manifestival",
+      "artist": "manifest",
+      "ms": 30812670,
+      "spotifyUri": null
+    },
+    {
+      "title": "BULLY",
+      "artist": "Kanye West",
+      "ms": 17987345,
+      "spotifyUri": null
+    }
+  ],
+  "months": [
+    {
+      "key": "2026-01",
+      "label": "January",
+      "short": "JAN",
+      "ms": 740484817,
+      "hours": 205.7,
+      "plays": 4554,
+      "uniqueSongs": 2414,
+      "topArtist": null,
+      "mood": "Soft Beginnings",
+      "genre": "R&B · Mellow",
+      "topSongs": [
+        {
+          "title": "Love Language",
+          "artist": "Kehlani",
+          "ms": 4313965,
+          "spotifyUri": "spotify:track:4jM3c9KLTO9iZPm9A7neiL"
+        },
+        {
+          "title": "Wanderlust",
+          "artist": "The Weeknd",
+          "ms": 5737560,
+          "spotifyUri": "spotify:track:6V9TlCdwLeQes4FX5zxz3f"
+        },
+        {
+          "title": "TAKE MY BREATH",
+          "artist": "XG",
+          "ms": 9909891,
+          "spotifyUri": "spotify:track:6f9cRA5Ar7RggRyShSCmIl"
+        }
+      ],
+      "dataStatus": "export"
+    },
+    {
+      "key": "2026-02",
+      "label": "February",
+      "short": "FEB",
+      "ms": 471259378,
+      "hours": 130.9,
+      "plays": 2810,
+      "uniqueSongs": 1536,
+      "topArtist": null,
+      "mood": "Latin Energy",
+      "genre": "Latin · Upbeat",
+      "topSongs": [
+        {
+          "title": "BAILE INoLVIDABLE",
+          "artist": "Bad Bunny",
+          "ms": 18339771,
+          "spotifyUri": "spotify:track:2lTm559tuIvatlT1u0JYG2"
+        },
+        {
+          "title": "NUEVAYoL",
+          "artist": "Bad Bunny",
+          "ms": 12221116,
+          "spotifyUri": "spotify:track:5TFD2bmFKGhoCRbX61nXY5"
+        },
+        {
+          "title": "NARI NARI NARI",
+          "artist": "Saint Levant",
+          "ms": 5897342,
+          "spotifyUri": "spotify:track:7zO8pvhMf6s1DzMMiV7CaU"
+        }
+      ],
+      "dataStatus": "export"
+    },
+    {
+      "key": "2026-03",
+      "label": "March",
+      "short": "MAR",
+      "ms": 794718841,
+      "hours": 220.8,
+      "plays": 4867,
+      "uniqueSongs": 2497,
+      "topArtist": null,
+      "mood": "Main Character",
+      "genre": "Hip-Hop · Confident",
+      "topSongs": [
+        {
+          "title": "BULLY",
+          "artist": "Kanye West",
+          "ms": 3421045,
+          "spotifyUri": null
+        },
+        {
+          "title": "Triple 7",
+          "artist": "P1Harmony",
+          "ms": 8824929,
+          "spotifyUri": "spotify:track:0Zgl943lXtTtMSRYs2amTi"
+        },
+        {
+          "title": "UNIQUE",
+          "artist": "P1Harmony",
+          "ms": 11600531,
+          "spotifyUri": "spotify:track:2UcWuaUqRrKRL8iTA92ELO"
+        }
+      ],
+      "dataStatus": "export"
+    },
+    {
+      "key": "2026-04",
+      "label": "April",
+      "short": "APR",
+      "ms": 446051803,
+      "hours": 123.9,
+      "plays": 2791,
+      "uniqueSongs": 1665,
+      "topArtist": null,
+      "mood": "After Hours",
+      "genre": "Alternative · Moody",
+      "topSongs": [
+        {
+          "title": "After Hours",
+          "artist": "The Weeknd",
+          "ms": 5774651,
+          "spotifyUri": "spotify:track:2p8IUWQDrpjuFltbdgLOag"
+        },
+        {
+          "title": "NAIL",
+          "artist": "Yves",
+          "ms": 4699955,
+          "spotifyUri": null
+        },
+        {
+          "title": "Broken Clocks",
+          "artist": "SZA",
+          "ms": 5187628,
+          "spotifyUri": "spotify:track:2fXwCWkh6YG5zU1IyvQrbs"
+        }
+      ],
+      "dataStatus": "export"
+    },
+    {
+      "key": "2026-05",
+      "label": "May",
+      "short": "MAY",
+      "ms": 478369249,
+      "hours": 132.9,
+      "plays": 3517,
+      "uniqueSongs": 1855,
+      "topArtist": null,
+      "mood": "Mixed Signals",
+      "genre": "Eclectic · Playful",
+      "topSongs": [
+        {
+          "title": "NUEVAYoL",
+          "artist": "Bad Bunny",
+          "ms": 12221116,
+          "spotifyUri": "spotify:track:5TFD2bmFKGhoCRbX61nXY5"
+        },
+        {
+          "title": "REDRED",
+          "artist": "CORTIS",
+          "ms": 5895383,
+          "spotifyUri": "spotify:track:2fCwv2ppU5nTRTckomIGsd"
+        },
+        {
+          "title": "What Goes Around.../...Comes Around (Interlude)",
+          "artist": "Justin Timberlake",
+          "ms": 3240675,
+          "spotifyUri": "spotify:track:3pD0f7hSJg2XdQ6udw5Tey"
+        }
+      ],
+      "dataStatus": "export"
+    },
+    {
+      "key": "2026-06",
+      "label": "June",
+      "short": "JUN",
+      "ms": 789589283,
+      "hours": 219.3,
+      "plays": 4475,
+      "uniqueSongs": 2222,
+      "topArtist": null,
+      "mood": "Euphoria",
+      "genre": "Latin · Summer",
+      "topSongs": [
+        {
+          "title": "BAILE INoLVIDABLE",
+          "artist": "Bad Bunny",
+          "ms": 18339771,
+          "spotifyUri": "spotify:track:2lTm559tuIvatlT1u0JYG2"
+        },
+        {
+          "title": "LA MuDANZA",
+          "artist": "Bad Bunny",
+          "ms": 8738606,
+          "spotifyUri": "spotify:track:3G7agPwWfcORnWCAGMDOpm"
+        },
+        {
+          "title": "Callaita",
+          "artist": "Bad Bunny",
+          "ms": 5886740,
+          "spotifyUri": "spotify:track:71wFwRo8xGc4lrcyKwsvba"
+        }
+      ],
+      "dataStatus": "export"
+    },
+    {
+      "key": "2026-07",
+      "label": "July",
+      "short": "JUL",
+      "ms": 567709185,
+      "hours": 157.7,
+      "plays": 3641,
+      "uniqueSongs": 2096,
+      "topArtist": null,
+      "mood": "Dream State",
+      "genre": "Pop · Dreamy",
+      "topSongs": [
+        {
+          "title": "KISS N TELL",
+          "artist": "aespa",
+          "ms": 8035293,
+          "spotifyUri": "spotify:track:3Fse9qXqMNey4TL5mLy8IF"
+        },
+        {
+          "title": "Orbit Pop",
+          "artist": "aespa",
+          "ms": 9504637,
+          "spotifyUri": "spotify:track:1h2iwQKZhag9wx9JyrvQEU"
+        },
+        {
+          "title": "Kendime Yalan Söyledim",
+          "artist": "Seksendört",
+          "ms": 2805822,
+          "spotifyUri": "spotify:track:13XGeumHl6payK5U9fI0R7"
+        }
+      ],
+      "dataStatus": "export"
+    },
+    {
+      "key": "2026-08",
+      "label": "August",
+      "short": "AUG",
+      "ms": 419263112,
+      "hours": 116.5,
+      "plays": 2905,
+      "uniqueSongs": 1772,
+      "topArtist": null,
+      "mood": "Summer Glow",
+      "genre": "Pop · Warm",
+      "topSongs": [
+        {
+          "title": "Hileli",
+          "artist": "manifest",
+          "ms": 7447291,
+          "spotifyUri": "spotify:track:4eBE6hpwm7aJxIY4iwgwU8"
+        },
+        {
+          "title": "Cinderella",
+          "artist": "Saint Levant",
+          "ms": 3784401,
+          "spotifyUri": "spotify:track:7KxE9EjYl2Rsk6KAj4JHe0"
+        },
+        {
+          "title": "big feelings",
+          "artist": "Ariana Grande",
+          "ms": 2174559,
+          "spotifyUri": "spotify:track:6MFSqc8pzXlwfzXqWZEKd4"
+        }
+      ],
+      "dataStatus": "export"
+    },
+    {
+      "key": "2026-09",
+      "label": "September",
+      "short": "SEP",
+      "ms": 652663718,
+      "hours": 181.3,
+      "plays": 4247,
+      "uniqueSongs": 2373,
+      "topArtist": null,
+      "mood": "New Era",
+      "genre": "R&B · Bold",
+      "topSongs": [
+        {
+          "title": "BACKSTREETS",
+          "artist": "Don Toliver",
+          "ms": 6530730,
+          "spotifyUri": null
+        },
+        {
+          "title": "Gymnastics",
+          "artist": "Jae Stephens",
+          "ms": 4561865,
+          "spotifyUri": "spotify:track:0L6EbFzeKITZ82rlvavtIa"
+        },
+        {
+          "title": "INSIDE",
+          "artist": "Don Toliver",
+          "ms": 3522885,
+          "spotifyUri": null
+        }
+      ],
+      "dataStatus": "export"
+    },
+    {
+      "key": "2026-10",
+      "label": "October",
+      "short": "OCT",
+      "ms": 777386447,
+      "hours": 215.9,
+      "plays": 4991,
+      "uniqueSongs": 3100,
+      "topArtist": null,
+      "mood": "Late Night",
+      "genre": "R&B · Dark",
+      "topSongs": [
+        {
+          "title": "Fantasize",
+          "artist": "ADÉLA",
+          "ms": 5395415,
+          "spotifyUri": "spotify:track:1BTOxhp8UU418uOLjUdqPm"
+        },
+        {
+          "title": "Too Many Nights",
+          "artist": "Metro Boomin",
+          "ms": 4926045,
+          "spotifyUri": null
+        },
+        {
+          "title": "Life of the Party",
+          "artist": "The Weeknd",
+          "ms": 7416095,
+          "spotifyUri": "spotify:track:3DBumrwaikaisVDQdcM7jU"
+        }
+      ],
+      "dataStatus": "export"
+    },
+    {
+      "key": "2026-11",
+      "label": "November",
+      "short": "NOV",
+      "ms": 584554965,
+      "hours": 162.4,
+      "plays": 3673,
+      "uniqueSongs": 2054,
+      "topArtist": null,
+      "mood": "Comfort Zone",
+      "genre": "Eclectic · Comfort",
+      "topSongs": [
+        {
+          "title": "Spotless Mind",
+          "artist": "Jhené Aiko",
+          "ms": 1948160,
+          "spotifyUri": "spotify:track:3F2Fp02Tqe5JNDjnLwQXt8"
+        },
+        {
+          "title": "Toz Pembe",
+          "artist": "manifest",
+          "ms": 7364911,
+          "spotifyUri": "spotify:track:24CSPGkF9QB1zW07dgtZhr"
+        },
+        {
+          "title": "Daha İyi",
+          "artist": "manifest",
+          "ms": 5931143,
+          "spotifyUri": "spotify:track:2AhfH5OG1o12XEqGZUgEPT"
+        }
+      ],
+      "dataStatus": "export"
+    },
+    {
+      "key": "2026-12",
+      "label": "December",
+      "short": "DEC",
+      "ms": null,
+      "hours": null,
+      "plays": 0,
+      "uniqueSongs": 0,
+      "topArtist": null,
+      "mood": "Closing Chapter",
+      "genre": "R&B · Hip-Hop · Reflective",
+      "topSongs": [
+        {
+          "title": "Vogue",
+          "artist": "Don Toliver",
+          "ms": 0,
+          "spotifyUri": null
+        },
+        {
+          "title": "Creme Brulee",
+          "artist": "Don Toliver",
+          "ms": 0,
+          "spotifyUri": null
+        },
+        {
+          "title": "Beep Beep",
+          "artist": "LNGSHOT",
+          "ms": 1292600,
+          "spotifyUri": "spotify:track:4Q30zTVIY9wTy9DewHL3Vp"
+        }
+      ],
+      "dataStatus": "rolling-snapshot",
+      "snapshotNote": "Current four-week snapshot; not a complete calendar-month total."
+    }
+  ],
+  "moments": [
+    {
+      "month": "2026-01",
+      "type": "concert",
+      "title": "P1Harmony Concert",
+      "description": "A live music highlight."
+    },
+    {
+      "month": "2026-02",
+      "type": "peak",
+      "title": "Bad Bunny Halftime Show",
+      "description": "A standout pop-culture moment."
+    },
+    {
+      "month": "2026-03",
+      "type": "personal",
+      "title": "Birthday",
+      "description": "A personal milestone."
+    },
+    {
+      "month": "2026-04",
+      "type": "discovery",
+      "title": "Spring Reset",
+      "description": "A fresh start for the season."
+    },
+    {
+      "month": "2026-05",
+      "type": "concert",
+      "title": "Kanye West Concert · Istanbul",
+      "description": "A live show in Istanbul."
+    },
+    {
+      "month": "2026-06",
+      "type": "concert",
+      "title": "Bad Bunny & The Weeknd",
+      "description": "A month marked by two major artists."
+    },
+    {
+      "month": "2026-07",
+      "type": "personal",
+      "title": "Sister's Wedding",
+      "description": "A special family celebration."
+    },
+    {
+      "month": "2026-08",
+      "type": "personal",
+      "title": "Summer Mood",
+      "description": "A summer highlight."
+    },
+    {
+      "month": "2026-09",
+      "type": "personal",
+      "title": "Last Summer Vacation",
+      "description": "One last break before uni."
+    },
+    {
+      "month": "2026-10",
+      "type": "concert",
+      "title": "Uni Start",
+      "description": "A new university chapter."
+    }
+  ],
+  "favorites": [
+    {
+      "title": "L'amour de ma vie",
+      "artist": "Billie Eilish",
+      "story": "Carried me through a lot of heartbreak.",
+      "spotifyUri": ""
+    },
+    {
+      "title": "Cool with you",
+      "artist": "NewJeans",
+      "story": "Makes me nostalgic. I listen to it whenever I want to relax.",
+      "spotifyUri": ""
+    },
+    {
+      "title": "High for this",
+      "artist": "The Weeknd",
+      "story": "One of my favorite songs for almost 13 years. It introduced me to The Weeknd.",
+      "spotifyUri": ""
+    }
+  ]
+}
